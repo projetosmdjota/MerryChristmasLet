@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cartão de Natal — Leticia</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <div class="snow" aria-hidden="true"></div>
+
+    <main class="card">
+      <h1>Leticia, desculpe</h1>
+      <p class="subtitle">Abra e leia</p>
+
+      <div class="reveal">
+        <button class="gift" id="btnGift" type="button">Abrir carta</button>
+      </div>
+
+      <div class="message hidden" id="msg">
+        <p style="margin:0 0 10px">
+          Leticia, esse é um pedido sincero de paz, caso não queira ser novamente minha amiga, não há problema, mas leia a mensagem a seguir, por favor!
+        </p>
+        <p style="margin:0">
+          O ocorrido não passou de um mal entendido, quero deixar claro, que minha intenção nunca foi, e nunca vai ser ofender
+          uma mulher, seja ela qual for, vai contra a minha ideologia, a ofensa era exclusiva para o Filipe, ver que você se 
+          ofendeu, me surpreendeu muito, e eu fiquei muito tempo com a mente fechada, insistindo em que "Se eu não me considero errado, 
+          não irei pedir desculpas", mas isso mudou, percebi que conforme o tempo passa, as amizades vão enfraquecendo, isso é normal
+          e quanto mais tempo eu fico brigado com uma pessoa que estava todo dia, rindo e conversando comigo, esse "enfraquecimento", acontece
+          de uma forma muito antecipada, e por isso eu decidi deixar meu ego de lado (foi bem dificil), e vir até de forma meio covarde, pedir, as mais sinceras desculpas,
+          caso não aceite, nao tem problema, eu entendo, sei que esta chateada. (Por favor, leia o outro link).
+        </p>
+      </div>
+
+      <div class="btnrow">
+        <a class="btn secondary" href="index.html">Voltar ↩</a>
+      </div>
+
+      <hr class="sep" />
+    </main>
+  </div>
+
+  <script src="snow.js"></script>
+  <script>
+    const btn = document.getElementById('btnGift');
+    const msg = document.getElementById('msg');
+
+    btn.addEventListener('click', () => {
+      msg.classList.toggle('hidden');
+      btn.textContent = msg.classList.contains('hidden') ? 'Abrir carta' : 'Fechar carta';
+    });
+
+    document.getElementById('spark').addEventListener('click', (e) => {
+      const holder = document.querySelector('.snow');
+      holder.innerHTML = '';
+    });
+  </script>
+</body>
+</html>
